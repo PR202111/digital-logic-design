@@ -1,0 +1,23 @@
+# Verilog simulation files
+*.vvp
+*.vcd
+*.out
+
+# Simulation directories
+*_sim
+sim/
+
+# OS files
+.DS_Store
+.gitkeep
+
+# Build artifacts
+*.o
+*.a
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+*~
+.idea/
